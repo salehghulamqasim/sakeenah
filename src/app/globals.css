@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-calm-200;
+  }
+  
+  body {
+    @apply bg-calm-50 text-calm-800 font-calm;
+    background-attachment: fixed;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .calm-card {
+    @apply bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg border border-calm-200 p-6 transition-all duration-300 hover:shadow-xl;
+  }
+  
+  .serene-button {
+    @apply bg-serenity-500 hover:bg-serenity-600 text-white px-6 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 active:scale-95;
+  }
+  
+  .peaceful-button {
+    @apply bg-peaceful-500 hover:bg-peaceful-600 text-white px-6 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 active:scale-95;
+  }
+  
+  .grounding-button {
+    @apply bg-nature-500 hover:bg-nature-600 text-white px-6 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 active:scale-95;
+  }
+  
+  .mood-scale {
+    @apply flex items-center justify-center space-x-2 p-4;
+  }
+  
+  .mood-option {
+    @apply w-12 h-12 rounded-full border-2 border-transparent cursor-pointer transition-all duration-300 hover:scale-110;
+  }
+  
+  .breathing-circle {
+    @apply w-32 h-32 rounded-full bg-serenity-400 flex items-center justify-center mx-auto transition-all duration-500 ease-in-out;
+  }
+  
+  .calm-text {
+    @apply text-calm-600 leading-relaxed;
+  }
+  
+  .spiritual-text {
+    @apply text-peaceful-700 italic leading-relaxed;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .glass-effect {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.7);
+  }
+}
